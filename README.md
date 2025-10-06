@@ -14,7 +14,7 @@ Company: VI-JOHN Healthcare India LLP
 
 Location: Gurugram, Haryana
 
-Duration: 1st September 2025 – 15th October 2025
+Duration: 1st September 2025 – 10th October 2025
 
 Role: Data Analyst Intern (Real-Time Data Analytics)
 
